@@ -60,7 +60,7 @@ When snyk test runs, it tries to autodetect your project type by looking for the
 5. snyk container
 <img width="831" alt="Screen Shot 2022-06-06 at 20 44 13" src="https://user-images.githubusercontent.com/23300080/172226015-86c1a42a-583e-4024-b386-2b6df031d7d0.png">
 
-6. [k8s](https://docs.snyk.io/products/snyk-container/kubernetes-workload-and-image-scanning/kubernetes-integration-overview) 
+6. integrate with [k8s](https://docs.snyk.io/products/snyk-container/kubernetes-workload-and-image-scanning/kubernetes-integration-overview) 
 
 General idea:
 It gives you a detailed report and further solutions of any vulnerability found. It is easy to deploy and covers the security database extensively. it is excellent, scanning the images(new/old) for any potential threat.
