@@ -1,3 +1,3 @@
 This is the PoC in order to review the synk and code guru reviewer.
-* snyk
+* [Snyk](https://github.com/elham-zs/snyk-guru-review/wiki/snyk)
 * code guru
