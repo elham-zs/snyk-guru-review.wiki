@@ -3,7 +3,7 @@ AWS CodeGuru is actually made up of two separate tools, including a [Reviewer](h
 Developers must commit the code they want to review to a hosting repository such as GitHub, Bitbucket Cloud or AWS CodeCommit. CodeGuru Reviewer analyze that code, searching for bugs and offering potential fixes for them. This is all done within the code repository itself, so for example, if the developer is using GitHub, CodeGuru will create a pull request and add a comment with specific information about the bug it has found and any potential fixes it recommends.
 
 It only support Java and Python. it detects resource leak prevention or security analysis, secrets, validates input parameters validation.
-it supports:
+
 [AWS CodeCommit](https://docs.aws.amazon.com/codecommit/latest/userguide/welcome.html)
 
 * Bitbucket
